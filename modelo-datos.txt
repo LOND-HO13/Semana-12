@@ -1,0 +1,19 @@
+Entidad: Causa
+Campos principales:
+- id
+- titulo
+- descripcion
+- fecha
+
+Propósito:
+Almacenar la información principal de las problemáticas o propuestas ciudadanas que se desean escalar. Guarda el texto que posteriormente servirá de base para armar el documento formal de la petición.
+
+Entidad: Apoyo
+Campos principales:
+- id
+- causa_id
+- nombre
+- fecha
+
+Propósito:
+Registrar de manera individual los respaldos ciudadanos, vinculándolos a una causa específica (mediante el causa_id) para legitimar la iniciativa, sin necesidad de almacenar datos privados o ultrasensibles.

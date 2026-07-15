@@ -1,0 +1,5 @@
+1. Un líder juvenil o ciudadano accede a la plataforma y redacta una nueva causa comunitaria detallando la problemática local.
+2. El sistema guarda la propuesta en la base de datos y genera un enlace único para que la iniciativa pueda ser difundida.
+3. Los habitantes del municipio ingresan al enlace y registran su apoyo de manera ágil, interactuando con una interfaz sencilla.
+4. El sistema tabula los respaldos en tiempo real, manteniendo un contador público y transparente visible para toda la comunidad.
+5. Al alcanzar la meta de apoyos, el sistema consolida los datos y genera automáticamente un documento PDF estructurado como una petición formal, lista para ser presentada ante la administración municipal.

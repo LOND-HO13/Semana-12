@@ -1,0 +1,10 @@
+Flujo de automatización comunitaria:
+
+- Evento que activa la automatización:
+El registro exitoso de una nueva causa ciudadana dentro de la plataforma web.
+
+- Mensaje que se envía a Telegram:
+"🚨 Nueva iniciativa registrada en el sistema de la Plataforma Municipal. Por favor, ingresar al panel de control para revisar los detalles y validar su publicación."
+
+- Información que NO debe enviarse por seguridad:
+Documentos de identidad (cédulas), teléfonos de contacto, direcciones exactas de residencia, historiales legales, orientaciones políticas o cualquier dato personal que exponga la privacidad del ciudadano denunciante.
